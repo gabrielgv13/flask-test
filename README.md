@@ -38,5 +38,5 @@ uv run python main.py
 ```
 
 ## Notes
-This repository is intended as a beginner-friendly Flask and SQLAlchemy practice project.
-The HTML Templates were vibecoded to feel more enterprise-ish.
+- This repository is intended as a beginner-friendly Flask and SQLAlchemy practice project.
+- The HTML Templates were vibecoded to feel more enterprise-ish.
