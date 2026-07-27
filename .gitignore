@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+.env
+instance/
+.pytest_cache/

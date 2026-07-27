@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Control - Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            margin: 0;
+            color: #111827;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 32px;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+        .header h1 { margin: 0; font-size: 28px; }
+        .pill {
+            background: #2563eb;
+            color: white;
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-size: 14px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        }
+        .balance {
+            font-size: 32px;
+            font-weight: bold;
+            margin: 8px 0;
+        }
+        .positive { color: #16a34a; }
+        .stat-row {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 12px;
+            color: #4b5563;
+        }
+        .list-item {
+            padding: 10px 0;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .list-item:last-child { border-bottom: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1>Finance Control</h1>
+                <p>Welcome back, {{ user_name }} — here’s a simple snapshot of your money.</p>
+            </div>
+            <div class="pill">Premium Plan</div>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Net Balance</h3>
+                <div class="balance positive">$24,580.00</div>
+                <p>+12.4% compared to last month</p>
+                <div class="stat-row">
+                    <span>Income</span>
+                    <strong>$36,200</strong>
+                </div>
+                <div class="stat-row">
+                    <span>Expenses</span>
+                    <strong>$11,620</strong>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Upcoming Bills</h3>
+                <div class="list-item">Rent — $1,200</div>
+                <div class="list-item">Utilities — $180</div>
+                <div class="list-item">Insurance — $320</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
