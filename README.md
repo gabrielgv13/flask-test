@@ -23,11 +23,18 @@ The app uses Flask to manage routes and render templates, while SQLAlchemy handl
 - templates/: HTML files for the UI
 
 ## Run locally
+### Using a virtual environment
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 pip install -e .
 python main.py
+```
+
+### Using the `uv` Python manager
+```bash
+uv install
+uv run python main.py
 ```
 
 ## Notes
